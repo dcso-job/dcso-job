@@ -1,11 +1,6 @@
 <p align="center">
-  <img src="profile-" alt="Dickson Channel Omar - Professional Portfolio" width="100%">
-</p>
+  <img src="./bannerdcprofile.png" alt="Dickson Channel Omar - Professional Portfolio" width="100%">
 
-<h1 align="center">Dickson Channel Omar</h1>
-
-<h3 align="center">
-HR Leadership × Data Science × AI × Business Strategy
 </h3>
 
 <p align="center">
@@ -30,7 +25,7 @@ My professional background spans global HR management, organisational transforma
 
 Currently pursuing certification in Data Science to strengthen my capabilities in predictive analytics, machine learning, artificial intelligence and evidence-based business decision-making.
 
-I am passionate about bridging people, data, technology and business strategy to solve complex organisational challenges and support sustainable business growth.
+My mission is to bridge people, data, technology and business strategy to solve complex organisational challenges and drive sustainable business growth.
 
 ---
 
@@ -51,7 +46,7 @@ I am passionate about bridging people, data, technology and business strategy to
 - Middle East
 - Africa
 
-### 🏢 Industry Exposure & Interests
+### 🏢 Industry Experience & Interests
 
 - FinTech, CFD & Forex
 - iGaming
@@ -78,6 +73,21 @@ I am passionate about bridging people, data, technology and business strategy to
 
 ---
 
+## 🚀 Strategic Initiatives & Experience
+
+- Organisational Restructuring & Transformation
+- Global Workforce Planning & Headcount Strategy
+- Executive Recruitment & Leadership Hiring
+- HR Governance & Policy Harmonisation
+- Performance Management Frameworks
+- HRIS & Recruitment Technology Implementation
+- Executive Dashboards & Workforce Reporting
+- International Mobility & Global HR Operations
+- Employee Experience & Retention Strategies
+- Recruitment Process Automation & Optimisation
+
+---
+
 ## 🛠️ Technology & Analytical Toolkit
 
 ### Data Science & Analytics — Developing Skills
@@ -90,7 +100,7 @@ I am passionate about bridging people, data, technology and business strategy to
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -120,7 +130,7 @@ I am passionate about bridging people, data, technology and business strategy to
 
 **Global CFD, Forex & iGaming Industries**
 
-A synthetic-data case study exploring strategic workforce planning, employee attrition prediction, compensation analysis and responsible AI applications.
+A synthetic-data case study exploring workforce planning, employee attrition prediction, compensation analysis and responsible AI applications.
 
 | Project Metric | Result |
 |---|---:|
@@ -134,7 +144,7 @@ A synthetic-data case study exploring strategic workforce planning, employee att
 | Precision | 65.6% |
 | Recall | 33.9% |
 
-**Technical Methodology**
+### Technical Methodology
 
 - Exploratory Data Analysis
 - Data Cleaning & Preprocessing
@@ -145,7 +155,7 @@ A synthetic-data case study exploring strategic workforce planning, employee att
 - Data Visualisation
 - Fairness & Responsible AI Assessment
 
-**Business Applications**
+### Business Applications Explored
 
 - Strategic Workforce Planning
 - Employee Retention Strategy
@@ -153,9 +163,11 @@ A synthetic-data case study exploring strategic workforce planning, employee att
 - Organisational Risk Assessment
 - Executive Decision Support
 
-All findings are based on synthetic data and are not real-world industry benchmarks. The project was developed with AI-assisted coding as part of my ongoing Data Science learning portfolio.
+All findings are based on synthetic data and are not real-world industry benchmarks. The model has limited recall and is not validated for real-world deployment.
 
-[Explore Project Repository](https://github.com/dcso-job/people-analytics-workforce-intelligence)
+Developed with AI-assisted coding as part of my ongoing Data Science learning portfolio.
+
+[![View Project](https://img.shields.io/badge/View-Project%20Repository-16867c?style=for-the-badge&logo=github)](https://github.com/dcso-job/people-analytics-workforce-intelligence)
 
 ---
 
@@ -241,7 +253,7 @@ Developing practical knowledge and analytical capabilities in:
 
 ---
 
-## 📉 GitHub Activity
+## 📊 GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=dcso-job&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics">
@@ -259,7 +271,7 @@ Developing practical knowledge and analytical capabilities in:
 
 ## 🤝 Open to Opportunities
 
-I am open to global, regional, remote, consulting and project-based opportunities across:
+Open to global, regional, remote, consulting and project-based opportunities.
 
 ### Leadership & Strategy
 
@@ -287,7 +299,7 @@ I am open to global, regional, remote, consulting and project-based opportunitie
 ![Contract](https://img.shields.io/badge/Contract-F7931E?style=flat-square)
 ![International](https://img.shields.io/badge/International-16867c?style=flat-square)
 
-📍 Based in Malaysia | Open to International Opportunities
+📍 Kuala Lumpur, Malaysia | Open to International Opportunities
 
 ---
 
@@ -313,4 +325,3 @@ Open to professional networking, strategic collaborations, consulting and career
 <p align="center">
   <i>Turning workforce insights into business intelligence.</i>
 </p>
-
