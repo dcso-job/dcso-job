@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="profile-banner.png" alt="Dickson Channel Omar - Professional Portfolio" width="100%">
+  <img src="profile-" alt="Dickson Channel Omar - Professional Portfolio" width="100%">
 </p>
 
 <h1 align="center">Dickson Channel Omar</h1>
